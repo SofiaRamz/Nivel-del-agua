@@ -1,0 +1,1113 @@
+object frmMain: TfrmMain
+  Left = 560
+  Top = 240
+  Caption = 'Medicion nivel de agua'
+  ClientHeight = 584
+  ClientWidth = 366
+  Fill.Kind = Gradient
+  Fill.Gradient.Points = <
+    item
+      Color = xFF0D1F35
+      Offset = 0.000000000000000000
+    end
+    item
+      Color = claWhite
+      Offset = 1.000000000000000000
+    end>
+  Position = Designed
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnShow = FormShow
+  Touch.GestureManager = GestureManager1
+  Left = 560
+  Top = 240
+  DesignerMasterStyle = 3
+  object VertScrollBox1: TVertScrollBox
+    Align = Client
+    Size.Width = 366.000000000000000000
+    Size.Height = 515.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    ShowScrollBars = False
+    Viewport.Width = 366.000000000000000000
+    Viewport.Height = 515.000000000000000000
+    object gridMetrics: TGridLayout
+      Align = Top
+      ItemHeight = 75.000000000000000000
+      ItemWidth = 344.000000000000000000
+      Orientation = Horizontal
+      Margins.Left = 12.000000000000000000
+      Margins.Right = 12.000000000000000000
+      Margins.Bottom = 12.000000000000000000
+      Position.X = 12.000000000000000000
+      Position.Y = 142.000000000000000000
+      Size.Width = 342.000000000000000000
+      Size.Height = 75.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      object recMetric4: TRectangle
+        Fill.Color = x18FFFFFF
+        Margins.Left = 4.000000000000000000
+        Margins.Top = 4.000000000000000000
+        Margins.Right = 4.000000000000000000
+        Margins.Bottom = 4.000000000000000000
+        Position.X = 4.000000000000000000
+        Position.Y = 4.000000000000000000
+        Size.Width = 336.000000000000000000
+        Size.Height = 67.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Color = x22FFFFFF
+        XRadius = 12.000000000000000000
+        YRadius = 12.000000000000000000
+        object lblMetVal4: TLabel
+          StyledSettings = [FontColor]
+          Position.X = 8.000000000000000000
+          Position.Y = 8.000000000000000000
+          Size.Width = 320.000000000000000000
+          Size.Height = 23.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Family = 'Courier New'
+          TextSettings.Font.Size = 19.000000000000000000
+          TextSettings.Font.StyleExt = {00070000000000000004000000}
+          TextSettings.HorzAlign = Center
+          Text = 'Hace 2s'
+          TabOrder = 0
+        end
+        object lblMetLbl4: TLabel
+          StyledSettings = [Family, Style]
+          Position.X = 8.000000000000000000
+          Position.Y = 39.000000000000000000
+          Size.Width = 320.000000000000000000
+          Size.Height = 23.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 10.000000000000000000
+          TextSettings.FontColor = xFFB7C4E4
+          TextSettings.HorzAlign = Center
+          Text = 'Ultima Actualizacion'
+          TabOrder = 1
+        end
+      end
+    end
+    object rectTankCard: TRectangle
+      Align = Top
+      Fill.Color = x18FFFFFF
+      Margins.Left = 10.000000000000000000
+      Margins.Top = -70.000000000000000000
+      Margins.Right = 12.000000000000000000
+      Margins.Bottom = 12.000000000000000000
+      Position.X = 10.000000000000000000
+      Position.Y = -70.000000000000000000
+      Size.Width = 344.000000000000000000
+      Size.Height = 200.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Color = x22FFFFFF
+      XRadius = 18.000000000000000000
+      YRadius = 18.000000000000000000
+      object rectRoto: TRectangle
+        Fill.Kind = None
+        Position.X = 16.000000000000000000
+        Position.Y = 24.000000000000000000
+        Size.Width = 88.000000000000000000
+        Size.Height = 148.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+        XRadius = 44.000000000000000000
+        YRadius = 10.000000000000000000
+        object pathRotoBody: TPath
+          Align = Client
+          Data.Path = {
+            10000000000000000000304200009041020000006A075F427023834102000000
+            4B7C8C4270238341020000000000A44200009041010000000000A4420000FC42
+            020000000000A442D98503430200000041F98142000008430200000000003042
+            0000084302000000FD1AB84100000843020000000000C040D985034302000000
+            0000C0400000FC42010000000000C0400000904102000000D40E8E4170238341
+            0200000095F80042702383410200000000003042000090410300000000003042
+            00009041}
+          Fill.Color = xFFC8D3DC
+          Size.Width = 88.000000000000000000
+          Size.Height = 148.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = xFFB0BEC5
+          Stroke.Thickness = 1.200000047683716000
+          object rectWater: TRectangle
+            Align = Bottom
+            Fill.Color = xFF22C55E
+            Opacity = 0.850000023841857900
+            Position.Y = 68.000000000000000000
+            Size.Width = 88.000000000000000000
+            Size.Height = 80.000000000000000000
+            Size.PlatformDefault = False
+            Stroke.Kind = None
+            XRadius = 8.000000000000000000
+            YRadius = 12.000000000000000000
+          end
+        end
+      end
+      object lblPercent: TLabel
+        StyledSettings = [Family]
+        Position.X = 131.000000000000000000
+        Position.Y = 26.000000000000000000
+        Size.Width = 160.000000000000000000
+        Size.Height = 57.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 48.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        TextSettings.FontColor = xFF16A34A
+        Text = '75%'
+        TabOrder = 1
+      end
+      object lblPctDesc: TLabel
+        StyledSettings = [Family, Style]
+        Position.X = 131.000000000000000000
+        Position.Y = 83.000000000000000000
+        TextSettings.Font.Size = 11.000000000000000000
+        TextSettings.FontColor = xFF94A3B8
+        Text = 'Capacidad utilizada'
+        TabOrder = 2
+      end
+      object lblVolume: TLabel
+        StyledSettings = [Family, FontColor]
+        Position.X = 131.000000000000000000
+        Position.Y = 120.000000000000000000
+        Size.Width = 102.000000000000000000
+        Size.Height = 26.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 22.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        Text = '1,700 L'
+        TabOrder = 3
+      end
+      object lblVolDesc: TLabel
+        StyledSettings = [Family, Style]
+        Position.X = 131.000000000000000000
+        Position.Y = 154.000000000000000000
+        TextSettings.Font.Size = 10.000000000000000000
+        TextSettings.FontColor = xFF94A3B8
+        Text = 'Volumen Almacenado'
+        TabOrder = 4
+      end
+      object rectBarTrack: TRectangle
+        Fill.Color = xFFE2E8F0
+        Position.X = 16.000000000000000000
+        Position.Y = 179.000000000000000000
+        Size.Width = 305.000000000000000000
+        Size.Height = 9.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+        XRadius = 3.500000000000000000
+        YRadius = 3.500000000000000000
+        object rectBarFill: TRectangle
+          Align = Left
+          Fill.Color = xFF22C55E
+          Size.Width = 240.000000000000000000
+          Size.Height = 9.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Kind = None
+          XRadius = 4.000000000000000000
+          YRadius = 4.000000000000000000
+        end
+      end
+    end
+    object lytBottom: TLayout
+      Align = Top
+      Position.Y = 229.000000000000000000
+      Size.Width = 366.000000000000000000
+      Size.Height = 135.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 3
+      object expRaw: TExpander
+        Align = Top
+        IsExpanded = False
+        Margins.Left = 12.000000000000000000
+        Margins.Right = 12.000000000000000000
+        Margins.Bottom = 12.000000000000000000
+        Position.X = 12.000000000000000000
+        ShowCheck = False
+        Size.Width = 342.000000000000000000
+        Size.Height = 25.000000000000000000
+        Size.PlatformDefault = False
+        Text = 'Datos crudos del sensor'
+        TabOrder = 4
+        ParentShowHint = False
+        ShowHint = False
+        ContentSize = '200'
+        object layRawContent: TLayout
+          Touch.GestureManager = GestureManager1
+          Align = Top
+          Margins.Left = 12.000000000000000000
+          Margins.Right = 12.000000000000000000
+          Position.X = 12.000000000000000000
+          Size.Width = 176.000000000000000000
+          Size.Height = 180.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 0
+          object Layout1: TLayout
+            Align = Top
+            Size.Width = 176.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 0
+            object lblRawKey1: TLabel
+              Align = Left
+              StyledSettings = [Size, Style]
+              Size.Width = 140.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF94A3B8
+              Text = 'nivel_pct'
+              TabOrder = 10
+            end
+            object lblRawVal1: TLabel
+              Align = Right
+              StyledSettings = [Size, Style]
+              Position.X = 56.000000000000000000
+              Size.Width = 120.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF16A34A
+              Text = 'lblRawVal1'
+              TabOrder = 11
+            end
+          end
+          object Layout2: TLayout
+            Align = Top
+            Position.Y = 150.000000000000000000
+            Size.Width = 176.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 1
+            object lblRawKey2: TLabel
+              Align = Left
+              StyledSettings = [Size, Style]
+              Size.Width = 140.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF94A3B8
+              Text = 'timestamp'
+              TabOrder = 8
+            end
+            object lblRawVal2: TLabel
+              Align = Right
+              StyledSettings = [Size, Style]
+              Position.X = 56.000000000000000000
+              Size.Width = 120.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF16A34A
+              Text = 'lblRawVal1'
+              TabOrder = 9
+            end
+          end
+          object Layout3: TLayout
+            Align = Top
+            Position.Y = 120.000000000000000000
+            Size.Width = 176.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 2
+            object lblRawKey3: TLabel
+              Align = Left
+              StyledSettings = [Size, Style]
+              Size.Width = 140.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF94A3B8
+              Text = 'corriente_mA'
+              TabOrder = 6
+            end
+            object lblRawVal3: TLabel
+              Align = Right
+              StyledSettings = [Size, Style]
+              Position.X = 56.000000000000000000
+              Size.Width = 120.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF16A34A
+              Text = 'lblRawVal1'
+              TabOrder = 7
+            end
+          end
+          object Layout4: TLayout
+            Align = Top
+            Position.Y = 90.000000000000000000
+            Size.Width = 176.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 3
+            object lblRawKey4: TLabel
+              Align = Left
+              StyledSettings = [Size, Style]
+              Size.Width = 140.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF94A3B8
+              Text = 'voltaje_V'
+              TabOrder = 4
+            end
+            object lblRawVal4: TLabel
+              Align = Right
+              StyledSettings = [Size, Style]
+              Position.X = 56.000000000000000000
+              Size.Width = 120.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF16A34A
+              Text = 'lblRawVal1'
+              TabOrder = 5
+            end
+          end
+          object Layout5: TLayout
+            Align = Top
+            Position.Y = 60.000000000000000000
+            Size.Width = 176.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 4
+            object lblRawKey5: TLabel
+              Align = Left
+              StyledSettings = [Size, Style]
+              Size.Width = 140.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF94A3B8
+              Text = 'volumen_L'
+              TabOrder = 2
+            end
+            object lblRawVal5: TLabel
+              Align = Right
+              StyledSettings = [Size, Style]
+              Position.X = 56.000000000000000000
+              Size.Width = 120.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF16A34A
+              Text = 'lblRawVal1'
+              TabOrder = 3
+            end
+          end
+          object Layout6: TLayout
+            Align = Top
+            Position.Y = 30.000000000000000000
+            Size.Width = 176.000000000000000000
+            Size.Height = 30.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 5
+            object lblRawKey6: TLabel
+              Align = Left
+              StyledSettings = [Size, Style]
+              Size.Width = 140.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF94A3B8
+              Text = 'nivel_cm'
+              TabOrder = 0
+            end
+            object lblRawVal6: TLabel
+              Align = Right
+              StyledSettings = [Size, Style]
+              Position.X = 56.000000000000000000
+              Size.Width = 120.000000000000000000
+              Size.Height = 30.000000000000000000
+              Size.PlatformDefault = False
+              TextSettings.Font.Family = 'Courier New'
+              TextSettings.FontColor = xFF16A34A
+              Text = 'lblRawVal1'
+              TabOrder = 1
+            end
+          end
+        end
+      end
+      object expLog: TExpander
+        Align = Top
+        IsExpanded = False
+        Margins.Left = 12.000000000000000000
+        Margins.Right = 12.000000000000000000
+        Margins.Bottom = 12.000000000000000000
+        Position.X = 12.000000000000000000
+        Position.Y = 37.000000000000000000
+        ShowCheck = False
+        Size.Width = 342.000000000000000000
+        Size.Height = 25.000000000000000000
+        Size.PlatformDefault = False
+        Text = 'LOG de datos'
+        TabOrder = 3
+        ParentShowHint = False
+        ShowHint = False
+        ContentSize = '200'
+        object memLOG: TMemo
+          Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+          DataDetectorTypes = []
+          Align = Client
+          Size.Width = 200.000000000000000000
+          Size.Height = 200.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 0
+          Viewport.Width = 192.000000000000000000
+          Viewport.Height = 192.000000000000000000
+        end
+      end
+      object btnPerfilesGuardados: TButton
+        Align = Client
+        Margins.Left = 30.000000000000000000
+        Margins.Right = 30.000000000000000000
+        Margins.Bottom = 30.000000000000000000
+        Size.Width = 306.000000000000000000
+        Size.Height = 31.000000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'cornerbuttonstyle'
+        TabOrder = 5
+        Text = #55357#56512' Perfiles Guardados'
+        TextSettings.Trimming = None
+        OnClick = btnPerfilesGuardadosClick
+      end
+    end
+  end
+  object rectHeader: TRectangle
+    Align = Top
+    Fill.Color = x14FFFFFF
+    Padding.Right = 15.000000000000000000
+    Margins.Bottom = 12.000000000000000000
+    Size.Width = 366.000000000000000000
+    Size.Height = 57.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Color = x12FFFFFF
+    object lblAppName: TLabel
+      StyledSettings = [Style]
+      Position.X = 16.000000000000000000
+      Position.Y = 8.000000000000000000
+      TextSettings.Font.Family = 'Courier New'
+      TextSettings.Font.Size = 10.000000000000000000
+      TextSettings.FontColor = xFF94A3B8
+      Text = 'Monitoreo'
+      TabOrder = 0
+    end
+    object lblLocation: TLabel
+      StyledSettings = [Family]
+      Position.X = 16.000000000000000000
+      Position.Y = 31.000000000000000000
+      Size.Width = 161.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 17.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      TextSettings.FontColor = xFFB7C4E4
+      Text = 'Cisterna Principal'
+      TabOrder = 1
+    end
+    object circStatus: TCircle
+      Fill.Color = xFF16A34A
+      Position.X = 224.000000000000000000
+      Position.Y = 25.000000000000000000
+      Size.Width = 15.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Kind = None
+    end
+    object lblOnline: TLabel
+      StyledSettings = [Family, Style]
+      Position.X = 251.000000000000000000
+      Position.Y = 23.000000000000000000
+      TextSettings.Font.Size = 10.000000000000000000
+      TextSettings.FontColor = xFF16A34A
+      Text = 'En l'#237'nea'
+      TabOrder = 3
+    end
+    object btnConfig: TCircle
+      Align = Right
+      Cursor = crHandPoint
+      Fill.Color = x18FFFFFF
+      Position.X = 319.000000000000000000
+      Size.Width = 32.000000000000000000
+      Size.Height = 57.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Color = x22FFFFFF
+      OnClick = btnConfigClick
+      object lblConfigIcon: TLabel
+        Align = Client
+        StyledSettings = [Family, Style, FontColor]
+        Size.Width = 32.000000000000000000
+        Size.Height = 57.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 15.000000000000000000
+        TextSettings.HorzAlign = Center
+        Text = #9881
+        TabOrder = 0
+        object animBtnPress: TFloatAnimation
+          AutoReverse = True
+          Duration = 0.100000001490116100
+          PropertyName = 'Opacity'
+          StartValue = 1.000000000000000000
+          StopValue = 0.699999988079071000
+        end
+      end
+    end
+  end
+  object rectOverlay: TRectangle
+    Align = Client
+    Fill.Color = claNull
+    Size.Width = 366.000000000000000000
+    Size.Height = 515.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Kind = None
+    OnClick = rectOverlayClick
+    object animOverlay: TColorAnimation
+      Duration = 0.300000011920929000
+      PropertyName = 'Fill.Color'
+      StartValue = claNull
+      StopValue = x99000000
+    end
+    object rectModal: TRectangle
+      Align = Bottom
+      Fill.Color = xFF0F2035
+      Padding.Left = 12.000000000000000000
+      Padding.Top = 20.000000000000000000
+      Padding.Right = 12.000000000000000000
+      Padding.Bottom = 12.000000000000000000
+      Position.Y = 108.000000000000000000
+      Size.Width = 366.000000000000000000
+      Size.Height = 407.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Color = x22FFFFFF
+      XRadius = 24.000000000000000000
+      YRadius = 24.000000000000000000
+      object animModalIn: TFloatAnimation
+        Duration = 0.349999994039535500
+        Interpolation = Circular
+        PropertyName = 'Position.Y'
+        StartValue = 800.000000000000000000
+        StopValue = 0.000000000000000000
+      end
+      object rectHandle: TRectangle
+        Fill.Color = x33FFFFFF
+        Margins.Top = 12.000000000000000000
+        Margins.Bottom = 12.000000000000000000
+        Position.X = 148.000000000000000000
+        Position.Y = 10.000000000000000000
+        Size.Width = 72.000000000000000000
+        Size.Height = 8.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+        XRadius = 2.000000000000000000
+        YRadius = 2.000000000000000000
+      end
+      object editCapacidad: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        Align = Top
+        TabOrder = 1
+        KeyboardType = NumbersAndPunctuation
+        TextSettings.FontColor = claBeige
+        Position.X = 28.000000000000000000
+        Position.Y = 105.000000000000000000
+        Margins.Left = 16.000000000000000000
+        Margins.Right = 16.000000000000000000
+        Margins.Bottom = 12.000000000000000000
+        Size.Width = 310.000000000000000000
+        Size.Height = 32.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'Ej. 2267'
+        StyledSettings = [Family, Size, Style]
+      end
+      object btnCancelar: TButton
+        Position.X = 30.000000000000000000
+        Position.Y = 344.000000000000000000
+        Size.Width = 102.000000000000000000
+        Size.Height = 47.000000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'buttonstyle'
+        TabOrder = 2
+        Text = 'Cancelar'
+        TextSettings.Trimming = None
+        OnClick = btnCancelarClick
+      end
+      object btnGuardar: TButton
+        Position.X = 167.000000000000000000
+        Position.Y = 344.000000000000000000
+        Size.Width = 171.000000000000000000
+        Size.Height = 47.000000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'buttonstyle'
+        TabOrder = 3
+        Text = 'Guardar'
+        TextSettings.Trimming = None
+        OnClick = btnGuardarClick
+      end
+      object lblModalTitle: TLabel
+        Align = Top
+        StyledSettings = [Family, Style]
+        Position.X = 12.000000000000000000
+        Position.Y = 20.000000000000000000
+        Size.Width = 342.000000000000000000
+        Size.Height = 17.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 17.000000000000000000
+        TextSettings.FontColor = xFFB7C4E4
+        Text = 'Configuracion de Cisterna'
+        TabOrder = 4
+      end
+      object lblModalSub: TLabel
+        Align = Top
+        StyledSettings = [Family, Size, Style]
+        Position.X = 12.000000000000000000
+        Position.Y = 37.000000000000000000
+        Size.Width = 342.000000000000000000
+        Size.Height = 26.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.FontColor = xFF94A3B8
+        Text = 'Par'#225'metros del contenedor'
+        TabOrder = 5
+      end
+      object lblCapLabel: TLabel
+        Align = Top
+        StyledSettings = [Family, Size, Style]
+        Margins.Top = 20.000000000000000000
+        Margins.Bottom = 5.000000000000000000
+        Position.X = 12.000000000000000000
+        Position.Y = 83.000000000000000000
+        Size.Width = 342.000000000000000000
+        Size.Height = 17.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.FontColor = xFF94A3B8
+        Text = 'Capacidad Total (litros)'
+        TabOrder = 6
+      end
+    end
+  end
+  object rectPerfiles: TRectangle
+    Align = Client
+    Fill.Color = claNull
+    Size.Width = 366.000000000000000000
+    Size.Height = 625.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Kind = None
+    Visible = False
+    OnClick = rectPerfilesClick
+    object animPerfiles: TColorAnimation
+      Duration = 0.300000011920929000
+      PropertyName = 'Fill.Color'
+      StartValue = claNull
+      StopValue = x99000000
+    end
+    object rectMoPerfiles: TRectangle
+      Align = Bottom
+      Fill.Color = xFF0F2035
+      Padding.Left = 12.000000000000000000
+      Padding.Top = 20.000000000000000000
+      Padding.Right = 12.000000000000000000
+      Padding.Bottom = 12.000000000000000000
+      Position.Y = 214.000000000000000000
+      Size.Width = 366.000000000000000000
+      Size.Height = 411.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Color = x22FFFFFF
+      XRadius = 24.000000000000000000
+      YRadius = 24.000000000000000000
+      object animModalPerfIn: TFloatAnimation
+        Duration = 0.349999994039535500
+        Interpolation = Circular
+        PropertyName = 'Position.Y'
+        StartValue = 800.000000000000000000
+        StopValue = 0.000000000000000000
+      end
+      object rct2: TRectangle
+        Fill.Color = x33FFFFFF
+        Margins.Top = 12.000000000000000000
+        Margins.Bottom = 12.000000000000000000
+        Position.X = 148.000000000000000000
+        Position.Y = 10.000000000000000000
+        Size.Width = 72.000000000000000000
+        Size.Height = 8.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+        XRadius = 2.000000000000000000
+        YRadius = 2.000000000000000000
+      end
+      object btnCancelar1: TButton
+        Position.X = 30.000000000000000000
+        Position.Y = 362.000000000000000000
+        Size.Width = 102.000000000000000000
+        Size.Height = 33.000000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'buttonstyle'
+        TabOrder = 2
+        Text = 'Cancelar'
+        TextSettings.Trimming = None
+        OnClick = btnCancelar1Click
+      end
+      object btnAceptar: TButton
+        Position.X = 179.000000000000000000
+        Position.Y = 363.000000000000000000
+        Size.Width = 171.000000000000000000
+        Size.Height = 33.000000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'buttonstyle'
+        TabOrder = 3
+        Text = 'Aceptar'
+        TextSettings.Trimming = None
+        OnClick = btnAceptarClick
+      end
+      object lblModalTitle1: TLabel
+        Align = Top
+        StyledSettings = [Family, Style]
+        Position.X = 12.000000000000000000
+        Position.Y = 20.000000000000000000
+        Size.Width = 342.000000000000000000
+        Size.Height = 17.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 17.000000000000000000
+        TextSettings.FontColor = xFFB7C4E4
+        Text = 'Configuracion de Perfiles'
+        TabOrder = 4
+      end
+      object lblModalSub1: TLabel
+        Align = Top
+        StyledSettings = [Family, Size, Style]
+        Position.X = 12.000000000000000000
+        Position.Y = 37.000000000000000000
+        Size.Width = 342.000000000000000000
+        Size.Height = 17.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.FontColor = xFF94A3B8
+        Text = 'Parametros guardados anteriormente'
+        TabOrder = 5
+      end
+      object lblAdvertencia1: TLabel
+        Align = Top
+        StyledSettings = [Family, Size, Style]
+        Margins.Top = 12.000000000000000000
+        Position.X = 12.000000000000000000
+        Position.Y = 66.000000000000000000
+        Size.Width = 342.000000000000000000
+        Size.Height = 43.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.FontColor = xFF94A3B8
+        Text = 
+          #9888#65039' El usuario puede guardar 4 configuraciones de distintas '#13#10'cap' +
+          'acidades de cisternas'
+        TabOrder = 6
+      end
+      object gridPerfiles: TGridLayout
+        Align = Top
+        ItemHeight = 125.000000000000000000
+        ItemWidth = 158.000000000000000000
+        Orientation = Horizontal
+        Margins.Left = 12.000000000000000000
+        Margins.Right = 12.000000000000000000
+        Margins.Bottom = 12.000000000000000000
+        Position.X = 24.000000000000000000
+        Position.Y = 109.000000000000000000
+        Size.Width = 318.000000000000000000
+        Size.Height = 252.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 1
+        object rct: TRectangle
+          Fill.Color = x18FFFFFF
+          Padding.Left = 8.000000000000000000
+          Padding.Top = 8.000000000000000000
+          Padding.Right = 8.000000000000000000
+          Padding.Bottom = 8.000000000000000000
+          Margins.Left = 4.000000000000000000
+          Margins.Top = 4.000000000000000000
+          Margins.Right = 4.000000000000000000
+          Margins.Bottom = 4.000000000000000000
+          Position.X = 4.000000000000000000
+          Position.Y = 4.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 117.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = x22FFFFFF
+          XRadius = 12.000000000000000000
+          YRadius = 12.000000000000000000
+          ParentShowHint = False
+          ShowHint = False
+          object lblPerfil1: TLabel
+            Align = Top
+            StyledSettings = [FontColor]
+            HitTest = True
+            Margins.Bottom = 8.000000000000000000
+            Position.X = 8.000000000000000000
+            Position.Y = 8.000000000000000000
+            Size.Width = 134.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Family = 'Courier New'
+            TextSettings.Font.Size = 19.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = 'Conf 1'
+            TabOrder = 0
+            OnClick = lblPerfilClick
+          end
+          object lblLitros1: TLabel
+            Align = Top
+            StyledSettings = [Family, Style]
+            Position.X = 8.000000000000000000
+            Position.Y = 33.000000000000000000
+            Size.Width = 134.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 10.000000000000000000
+            TextSettings.FontColor = xFFB7C4E4
+            Text = '0 Lts'
+            TabOrder = 1
+          end
+          object btnGuardarConf: TButton
+            Align = Client
+            Size.Width = 134.000000000000000000
+            Size.Height = 59.000000000000000000
+            Size.PlatformDefault = False
+            StyleLookup = 'buttonstyle'
+            TabOrder = 2
+            Text = 'Guardar Configuraci'#243'n'
+            TextSettings.Trimming = None
+            OnClick = btnGuardarConfClick
+          end
+          object rbUsar: TRadioButton
+            Position.X = 113.000000000000000000
+            Position.Y = 3.000000000000000000
+            Size.Width = 25.000000000000000000
+            Size.Height = 23.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 3
+          end
+        end
+        object rct1: TRectangle
+          Fill.Color = x18FFFFFF
+          Padding.Left = 8.000000000000000000
+          Padding.Top = 8.000000000000000000
+          Padding.Right = 8.000000000000000000
+          Padding.Bottom = 8.000000000000000000
+          Margins.Left = 4.000000000000000000
+          Margins.Top = 4.000000000000000000
+          Margins.Right = 4.000000000000000000
+          Margins.Bottom = 4.000000000000000000
+          Position.X = 162.000000000000000000
+          Position.Y = 4.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 117.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = x22FFFFFF
+          XRadius = 12.000000000000000000
+          YRadius = 12.000000000000000000
+          object lblPerfil2: TLabel
+            Align = Top
+            StyledSettings = [FontColor]
+            HitTest = True
+            Margins.Bottom = 8.000000000000000000
+            Position.X = 8.000000000000000000
+            Position.Y = 8.000000000000000000
+            Size.Width = 134.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Family = 'Courier New'
+            TextSettings.Font.Size = 19.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = 'Conf 2'
+            TabOrder = 0
+            OnClick = lblPerfilClick
+          end
+          object lblLitros2: TLabel
+            Align = Top
+            StyledSettings = [Family, Style]
+            Position.X = 8.000000000000000000
+            Position.Y = 33.000000000000000000
+            Size.Width = 134.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 10.000000000000000000
+            TextSettings.FontColor = xFFB7C4E4
+            Text = 'o Lts'
+            TabOrder = 1
+          end
+          object btnGuardarConf2: TButton
+            Align = Client
+            Size.Width = 134.000000000000000000
+            Size.Height = 59.000000000000000000
+            Size.PlatformDefault = False
+            StyleLookup = 'buttonstyle'
+            TabOrder = 2
+            Text = 'Guardar Configuraci'#243'n'
+            TextSettings.Trimming = None
+            OnClick = btnGuardarConfClick
+          end
+          object rbUsar1: TRadioButton
+            Position.X = 113.000000000000000000
+            Position.Y = 3.000000000000000000
+            Size.Width = 25.000000000000000000
+            Size.Height = 23.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 3
+          end
+        end
+        object rct3: TRectangle
+          Fill.Color = x18FFFFFF
+          Padding.Left = 8.000000000000000000
+          Padding.Top = 8.000000000000000000
+          Padding.Right = 8.000000000000000000
+          Padding.Bottom = 8.000000000000000000
+          Margins.Left = 4.000000000000000000
+          Margins.Top = 4.000000000000000000
+          Margins.Right = 4.000000000000000000
+          Margins.Bottom = 4.000000000000000000
+          Position.X = 4.000000000000000000
+          Position.Y = 129.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 117.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = x22FFFFFF
+          XRadius = 12.000000000000000000
+          YRadius = 12.000000000000000000
+          object lblPerfil3: TLabel
+            Align = Top
+            StyledSettings = [FontColor]
+            HitTest = True
+            Margins.Bottom = 8.000000000000000000
+            Position.X = 8.000000000000000000
+            Position.Y = 8.000000000000000000
+            Size.Width = 134.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Family = 'Courier New'
+            TextSettings.Font.Size = 19.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = 'Conf 3'
+            TabOrder = 0
+            OnClick = lblPerfilClick
+          end
+          object lblLitros3: TLabel
+            Align = Top
+            StyledSettings = [Family, Style]
+            Position.X = 8.000000000000000000
+            Position.Y = 33.000000000000000000
+            Size.Width = 134.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 10.000000000000000000
+            TextSettings.FontColor = xFFB7C4E4
+            Text = '0 Lts'
+            TabOrder = 1
+          end
+          object btnGuardarConf3: TButton
+            Align = Client
+            Size.Width = 134.000000000000000000
+            Size.Height = 59.000000000000000000
+            Size.PlatformDefault = False
+            StyleLookup = 'buttonstyle'
+            TabOrder = 2
+            Text = 'Guardar Configuraci'#243'n'
+            TextSettings.Trimming = None
+            OnClick = btnGuardarConfClick
+          end
+          object rbUsar2: TRadioButton
+            Position.X = 113.000000000000000000
+            Position.Y = 2.000000000000000000
+            Size.Width = 25.000000000000000000
+            Size.Height = 23.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 3
+          end
+        end
+        object rct4: TRectangle
+          Fill.Color = x18FFFFFF
+          Padding.Left = 8.000000000000000000
+          Padding.Top = 8.000000000000000000
+          Padding.Right = 8.000000000000000000
+          Padding.Bottom = 8.000000000000000000
+          Margins.Left = 4.000000000000000000
+          Margins.Top = 4.000000000000000000
+          Margins.Right = 4.000000000000000000
+          Margins.Bottom = 4.000000000000000000
+          Position.X = 162.000000000000000000
+          Position.Y = 129.000000000000000000
+          Size.Width = 150.000000000000000000
+          Size.Height = 117.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = x22FFFFFF
+          XRadius = 12.000000000000000000
+          YRadius = 12.000000000000000000
+          object lblPerfil4: TLabel
+            Align = Top
+            StyledSettings = [FontColor]
+            HitTest = True
+            Margins.Bottom = 8.000000000000000000
+            Position.X = 8.000000000000000000
+            Position.Y = 8.000000000000000000
+            Size.Width = 134.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Family = 'Courier New'
+            TextSettings.Font.Size = 19.000000000000000000
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+            Text = 'Conf 4'
+            TabOrder = 0
+            OnClick = lblPerfilClick
+          end
+          object lblLitros4: TLabel
+            Align = Top
+            StyledSettings = [Family, Style]
+            Position.X = 8.000000000000000000
+            Position.Y = 33.000000000000000000
+            Size.Width = 134.000000000000000000
+            Size.Height = 17.000000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 10.000000000000000000
+            TextSettings.FontColor = xFFB7C4E4
+            Text = '0 Lts'
+            TabOrder = 1
+          end
+          object btnGuardarConf4: TButton
+            Align = Client
+            Size.Width = 134.000000000000000000
+            Size.Height = 59.000000000000000000
+            Size.PlatformDefault = False
+            StyleLookup = 'buttonstyle'
+            TabOrder = 2
+            Text = 'Guardar Configuraci'#243'n'
+            TextSettings.Trimming = None
+            OnClick = btnGuardarConfClick
+          end
+          object rbUsar3: TRadioButton
+            Position.X = 113.000000000000000000
+            Position.Y = 2.000000000000000000
+            Size.Width = 25.000000000000000000
+            Size.Height = 23.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 3
+          end
+        end
+      end
+    end
+  end
+  object GestureManager1: TGestureManager
+    Sensitivity = 80.000000000000000000
+    Left = 336
+    Top = 248
+    GestureData = <
+      item
+        Control = Owner
+        Collection = <
+          item
+            GestureID = sgiUp
+          end
+          item
+            GestureID = sgiDown
+          end>
+      end
+      item
+        Control = layRawContent
+        Collection = <>
+      end>
+  end
+end

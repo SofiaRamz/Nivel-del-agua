@@ -1,0 +1,191 @@
+inherited frmMain_LgXhdpiPh: TfrmMain_LgXhdpiPh
+  ClientHeight = 694
+  ClientWidth = 450
+  DesignerMasterStyle = 0
+  inherited VertScrollBox1: TVertScrollBox
+    Size.Width = 450.000000000000000000
+    Size.Height = 625.000000000000000000
+    Viewport.Width = 450.000000000000000000
+    Viewport.Height = 625.000000000000000000
+    inherited gridMetrics: TGridLayout
+      Size.Width = 426.000000000000000000
+      inherited rectMetric1: TRectangle
+        inherited lblMetVal1: TLabel
+          TextSettings.Font.StyleExt = {00070000000000000004000000}
+        end
+      end
+      inherited rectMetric2: TRectangle
+        inherited lblMetVal12: TLabel
+          TextSettings.Font.StyleExt = {00070000000000000004000000}
+        end
+      end
+      inherited rectMetric3: TRectangle
+        inherited lblMetVal3: TLabel
+          TextSettings.Font.StyleExt = {00070000000000000004000000}
+        end
+      end
+      inherited recMetric4: TRectangle
+        inherited lblMetVal4: TLabel
+          TextSettings.Font.StyleExt = {00070000000000000004000000}
+        end
+      end
+    end
+    inherited rectTankCard: TRectangle
+      Size.Width = 428.000000000000000000
+      inherited lblPercent: TLabel
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+      end
+      inherited lblVolume: TLabel
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+      end
+    end
+    inherited lytBottom: TLayout
+      Size.Width = 450.000000000000000000
+      inherited expRaw: TExpander
+        Size.Width = 426.000000000000000000
+        ContentSize = '200'
+      end
+      inherited expLog: TExpander
+        Size.Width = 426.000000000000000000
+        ContentSize = '200'
+        inherited memLOG: TMemo
+          Viewport.Width = 200.000000000000000000
+          Viewport.Height = 200.000000000000000000
+        end
+      end
+      inherited btnPerfilesGuardados: TButton
+        Size.Width = 390.000000000000000000
+      end
+    end
+  end
+  inherited rectHeader: TRectangle
+    Size.Width = 450.000000000000000000
+    inherited lblLocation: TLabel
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+    end
+    inherited btnConfig: TCircle
+      Position.X = 403.000000000000000000
+    end
+  end
+  inherited rectOverlay: TRectangle
+    Size.Width = 450.000000000000000000
+    Size.Height = 625.000000000000000000
+    inherited rectModal: TRectangle
+      Position.Y = 226.000000000000000000
+      Size.Width = 450.000000000000000000
+      Size.Height = 399.000000000000000000
+      inherited editCapacidad: TEdit
+        Position.Y = 117.000000000000000000
+        Size.Width = 394.000000000000000000
+      end
+      inherited btnCancelar: TButton
+        Position.Y = 328.000000000000000000
+      end
+      inherited btnGuardar: TButton
+        Position.X = 171.000000000000000000
+        Position.Y = 328.000000000000000000
+      end
+      inherited lblModalTitle: TLabel
+        Size.Width = 426.000000000000000000
+        Size.Height = 29.000000000000000000
+      end
+      inherited lblModalSub: TLabel
+        Position.Y = 49.000000000000000000
+        Size.Width = 426.000000000000000000
+      end
+      inherited lblCapLabel: TLabel
+        Position.Y = 95.000000000000000000
+        Size.Width = 426.000000000000000000
+      end
+      inherited lblAdvertencia: TLabel
+        Position.Y = 278.000000000000000000
+        Size.Width = 426.000000000000000000
+        Size.Height = 53.000000000000000000
+      end
+      inherited btnCalibrar: TButton
+        Position.Y = 219.000000000000000000
+        Size.Width = 396.000000000000000000
+        Size.Height = 47.000000000000000000
+      end
+      inherited lblInstruccion: TLabel
+        Position.Y = 161.000000000000000000
+        Size.Width = 426.000000000000000000
+        Size.Height = 53.000000000000000000
+      end
+    end
+  end
+  inherited rectPerfiles: TRectangle
+    Size.Width = 450.000000000000000000
+    Size.Height = 625.000000000000000000
+    inherited rectMoPerfiles: TRectangle
+      Position.Y = 115.000000000000000000
+      Size.Width = 450.000000000000000000
+      Size.Height = 510.000000000000000000
+      inherited btnCancelar1: TButton
+        Position.X = 36.000000000000000000
+        Position.Y = 438.000000000000000000
+        Size.Height = 56.000000000000000000
+      end
+      inherited btnAceptar: TButton
+        Position.X = 186.000000000000000000
+        Position.Y = 438.000000000000000000
+        Size.Height = 56.000000000000000000
+      end
+      inherited lblModalTitle1: TLabel
+        Size.Width = 426.000000000000000000
+        Size.Height = 37.000000000000000000
+      end
+      inherited lblModalSub1: TLabel
+        Position.Y = 57.000000000000000000
+        Size.Width = 426.000000000000000000
+        Size.Height = 32.000000000000000000
+      end
+      inherited lblAdvertencia1: TLabel
+        Position.Y = 101.000000000000000000
+        Size.Width = 426.000000000000000000
+        Size.Height = 83.000000000000000000
+      end
+      inherited gridPerfiles: TGridLayout
+        Position.Y = 184.000000000000000000
+        Size.Width = 402.000000000000000000
+        inherited rct: TRectangle
+          inherited lblPerfil1: TLabel
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+          end
+        end
+        inherited rct1: TRectangle
+          inherited lblPerfil2: TLabel
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+          end
+        end
+        inherited rct3: TRectangle
+          inherited lblPerfil3: TLabel
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+          end
+        end
+        inherited rct4: TRectangle
+          inherited lblPerfil4: TLabel
+            TextSettings.Font.StyleExt = {00070000000000000004000000}
+          end
+        end
+      end
+    end
+  end
+  inherited GestureManager1: TGestureManager
+    GestureData = <
+      item
+        Control = Owner
+        Collection = <
+          item
+            GestureID = sgiUp
+          end
+          item
+            GestureID = sgiDown
+          end>
+      end
+      item
+        Control = layRawContent
+        Collection = <>
+      end>
+  end
+end
