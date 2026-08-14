@@ -1,0 +1,29 @@
+# Configuración local de la aplicación
+Perfiles.ini
+
+# Archivos temporales de Delphi
+*.dcu
+*.~*
+*.identcache
+*.local
+*.tvsconfig
+
+# Carpetas generadas por Delphi
+__history/
+__recovery/
+Win32/
+Win64/
+Android/
+Debug/
+Release/
+
+# Archivos de compilación
+*.apk
+*.aab
+*.dSYM
+*.so
+
+# Archivos temporales
+*.tmp
+*.bak
+*.log
